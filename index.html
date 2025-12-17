@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitalSilver Wellness - Nourish Your Body, Protect Your Vision</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">🌿</span>
+                <span class="brand-name">VitalSilver Wellness</span>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+               <li><button id="signin-button" class="btn-secondary" onclick="window.location.href='signin.html'">Sign In</button></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1 class="hero-title">Nourish Your Body, <br><span class="highlight">Protect Your Vision</span></h1>
+                <p class="hero-subtitle">Specialized meal delivery and wellness guidance for seniors, featuring low-sodium recipes and eye-healthy nutrition.</p>
+                <div class="hero-buttons">
+                    <a href="#meal-plans" class="btn-primary">Explore Meal Plans</a>
+                    <a href="about.html" class="btn-outline">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image slide-in-right">
+                <img src="https://bucknerparkwayplace.org/wp-content/uploads/2022/04/5-Foods-Seniors-Should-Include-in-their-Diet.jpg" alt="Healthy meal for seniors">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat-card fade-in-up">
+                <div class="stat-number" data-target="15000">0</div>
+                <div class="stat-label">Meals Delivered</div>
+            </div>
+            <div class="stat-card fade-in-up" style="animation-delay: 0.2s">
+                <div class="stat-number" data-target="3500">0</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-card fade-in-up" style="animation-delay: 0.4s">
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">Health Tips Shared</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Cards -->
+    <section class="features" id="services">
+        <div class="container">
+            <h2 class="section-title fade-in">Our Wellness Focus</h2>
+            <p class="section-subtitle fade-in">Comprehensive health solutions tailored for seniors</p>
+            <div class="feature-grid">
+                <div class="feature-card flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="feature-icon">👁️</div>
+                            <h3>Eye Health</h3>
+                            <p>Protect your vision with targeted nutrition</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Vision & Eye Health</h3>
+                            <p>Foods rich in lutein, zeaxanthin, and omega-3s to prevent age-related eye issues</p>
+                            <a href="#" class="learn-more">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-card flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="feature-icon">🧂</div>
+                            <h3>Low-Sodium Recipes</h3>
+                            <p>Delicious meals under 500mg sodium</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Low Sodium Diets</h3>
+                            <p>Heart-healthy recipes that don't compromise on flavor, perfect for managing blood pressure</p>
+                            <a href="#" class="learn-more">Explore Recipes →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-card flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="feature-icon">🚚</div>
+                            <h3>Weekly Delivery Plans</h3>
+                            <p>Fresh meals delivered to your door</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Meal Delivery Service</h3>
+                            <p>Customizable plans with dietary options, delivered fresh weekly</p>
+                            <a href="#" class="learn-more">View Plans →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meal Planner Section -->
+    <section class="meal-planner" id="meal-plans">
+        <div class="container">
+            <h2 class="section-title">Interactive Meal Planner</h2>
+            <p class="section-subtitle">Customize your weekly meal plan based on your preferences</p>
+            <div class="planner-container">
+                <div class="planner-options">
+                    <div class="option-card" data-option="low-sodium">
+                        <span class="option-icon">🧂</span>
+                        <h4>Low Sodium</h4>
+                        <p>Heart-friendly meals</p>
+                    </div>
+                    <div class="option-card" data-option="eye-health">
+                        <span class="option-icon">👁️</span>
+                        <h4>Eye Health</h4>
+                        <p>Vision-boosting nutrition</p>
+                    </div>
+                    <div class="option-card" data-option="diabetic">
+                        <span class="option-icon">🩺</span>
+                        <h4>Diabetic-Friendly</h4>
+                        <p>Balanced blood sugar</p>
+                    </div>
+                    <div class="option-card" data-option="vegetarian">
+                        <span class="option-icon">🥬</span>
+                        <h4>Vegetarian</h4>
+                        <p>Plant-based options</p>
+                    </div>
+                </div>
+                <div class="selected-plan">
+                    <h3>Your Selected Plan</h3>
+                    <div id="selected-options"></div>
+                    <button class="btn-primary" id="submit-plan">Get My Custom Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <h2 class="section-title">Latest Health Tips</h2>
+            <div class="blog-grid">
+                <article class="blog-card fade-in-up">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiMuD_pmpAhAfKhKIQRd9c3RboKUgDU2I7_l4tqrpHkxc1-ubP-gxvp5moulSkcZpB4nY&usqp=CAU" alt="Senior enjoying healthy meal">
+                    <div class="blog-content">
+                        <span class="blog-category">Eye Health</span>
+                        <h3>5 Foods That Protect Your Vision</h3>
+                        <p>Discover the top nutrient-rich foods that can help prevent age-related macular degeneration...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                <article class="blog-card fade-in-up" style="animation-delay: 0.2s">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxgx7Nt-a1-SGXLP1dk78JBW2JtOSN4ztwiA&s" alt="Low sodium meal">
+                    <div class="blog-content">
+                        <span class="blog-category">Nutrition</span>
+                        <h3>Reducing Sodium Without Losing Flavor</h3>
+                        <p>Learn expert tips for creating delicious low-sodium meals that your taste buds will love...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                <article class="blog-card fade-in-up" style="animation-delay: 0.4s">
+                    <img src="https://agewellcare.in/wp-content/uploads/2025/03/Meal-Planning-for-Seniors_-Creating-Balanced-Easy-to-Prepare-Meals.png" alt="Senior exercising">
+                    <div class="blog-content">
+                        <span class="blog-category">Wellness</span>
+                        <h3>Holistic Health for Seniors</h3>
+                        <p>Explore the connection between nutrition, exercise, and mental wellness in your golden years...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your Health?</h2>
+            <p>Join thousands of seniors enjoying better nutrition and improved wellness</p>
+            <a href="signin.html" class="btn-primary">Get Started Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>VitalSilver Wellness</h4>
+                    <p>Empowering seniors with specialized nutrition and wellness solutions for healthier, happier lives.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="signin.html">Sign In</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📧 info@vitalsilver.com</li>
+                        <li>📞 1-800-WELLNESS</li>
+                        <li>📍 123 Health St, Boston, MA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 VitalSilver Wellness. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-button" id="chat-toggle">
+            <span class="chat-icon">💬</span>
+        </button>
+        <div class="chat-box" id="chat-box">
+            <div class="chat-header">
+                <h4>Live Chat Support</h4>
+                <button class="chat-close" id="chat-close">×</button>
+            </div>
+            <div class="chat-messages">
+                <div class="chat-message bot">
+                    <p>Hello! How can we help you today?</p>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button>Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign In Popup Modal -->
+    <div class="popup-modal" id="signin-popup">
+        <div class="popup-content">
+            <button class="popup-close" id="popup-close">×</button>
+            <h2>Welcome Back!</h2>
+            <p class="popup-subtitle">Sign in to access your personalized meal plans</p>
+            
+            <form class="auth-form" onsubmit="event.preventDefault(); window.location.href='signin.html';">
+                <div class="form-group">
+                    <label for="popup-email">Email Address</label>
+                    <input type="email" id="popup-email" required placeholder="your.email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="popup-password">Password</label>
+                    <input type="password" id="popup-password" required placeholder="Enter your password">
+                </div>
+                
+                <button type="submit" class="btn-primary btn-full">Sign In</button>
+            </form>
+            
+            <p class="auth-footer">
+                Don't have an account? <a href="signin.html">Create one</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
